@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "这个博客是怎么搭的"
-date: 2026-12-18 14:00:00 +0800
+date: 2026-12-18 09:30:00 +0800
 description: "一个干净、轻量的个人博客：Jekyll + GitHub Pages + 自定义域名。"
 tags: [技术, 博客]
 ---
