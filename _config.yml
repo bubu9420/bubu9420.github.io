@@ -1,0 +1,28 @@
+title: Bubu 的博客
+description: 记录技术、生活与思考的个人博客
+author: bubu
+url: "https://reelrank.top"
+baseurl: ""
+permalink: /:year/:month/:day/:title/
+timezone: Asia/Shanghai
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      comments: false
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
